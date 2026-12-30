@@ -1,4 +1,12 @@
-# Meikou Live Studio Mobile
+# Meikou Live Studio Mobile（已停止更新）
+
+> [!IMPORTANT]
+> **這個專案已停止更新，版本停在 0.1.9。新版手機 APP 在 [meikou-live-mobile](https://github.com/meikou1688/meikou-live-mobile)。**
+>
+> - 下載最新版 APK：[meikou-live-mobile 的最新 Release](https://github.com/meikou1688/meikou-live-mobile/releases/latest)
+> - 電腦版導播機：[meikou-live-studio](https://github.com/meikou1688/meikou-live-studio)
+>
+> 新版是另一個 APP，會和這個舊版並存，舊版的設定不會帶過去。以下是舊版的說明，保留作為紀錄。
 
 **首版驗收尚未通過。** 0.1.9 為開發中的跨廠牌驗證版本，尚未對外封裝。Windows USB 安裝請執行 `tools/install-android.cmd`，手機亦可直接開啟 APK。請參閱[首版 Android 功能對照與驗收紀錄](docs/ANDROID-V1-PARITY.md)。
 
